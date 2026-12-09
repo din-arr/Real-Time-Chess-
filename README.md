@@ -1,5 +1,7 @@
 # Real-Time Chess
 
+[![CI](https://github.com/din-arr/Real-Time-Chess-/actions/workflows/ci.yml/badge.svg)](https://github.com/din-arr/Real-Time-Chess-/actions/workflows/ci.yml)
+
 A browser-based chess project exploring multiplayer game synchronization, interactive chessboards and bot opponents using Next.js and WebSockets.
 
 **[Live frontend demo](https://chess-q4ps.vercel.app/)** · [WebSocket server](backend/server.js)
@@ -84,3 +86,13 @@ This project is a learning-oriented prototype rather than a production chess ser
 ## Contributing
 
 Issues and pull requests are welcome. For a bug report, include the browser, game flow, expected behavior and actual behavior.
+
+## Automated tests
+
+Run the regression suite locally:
+
+```bash
+cd backend && npm ci && node --test test/server.test.mjs
+```
+
+The same suite runs on GitHub Actions for pushes to main and pull requests.
